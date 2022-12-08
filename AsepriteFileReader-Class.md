@@ -1,5 +1,3 @@
-# AsepriteFileReader Class (AsepriteDotNet.IO)
-
 ## Definition
 <sub>Namespace: `AsepriteDotNet.IO`</sub><br/>
 <sub>Assembly: AsepriteDotNet.dll</sub><br/>

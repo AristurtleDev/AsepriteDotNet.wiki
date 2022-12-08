@@ -1,5 +1,3 @@
-# AsepriteFile Class (AsepriteDotNet.Document)
-
 ## Definition
 <sub>Namespace: `AsepriteDotNet.Document`</sub><br/>
 <sub>Assembly: AsepriteDotNet.dll</sub><br/>
