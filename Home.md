@@ -1,1 +1,3 @@
-Welcome to the AsepriteDotNet wiki!
+## Class Definitions
+*   `AsepriteDotNet.IO`
+    * [`AsepriteFileReader`](/AsepriteFileReader.md)
