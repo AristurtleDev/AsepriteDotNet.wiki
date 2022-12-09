@@ -1,41 +1,187 @@
 ## Definition
+
 <sub>Namespace: `AsepriteDotNet.Document`</sub><br/>
 <sub>Assembly: AsepriteDotNet.dll</sub><br/>
 <br/>
 
 The `AsepriteFile` class represents the contents of an aserpite file. It provides access to the sprite's size, color depth, frames, layers, tags, slices, tilesets, and warnings.
 
-*This class cannot be inherited*
+_This class cannot be inherited_
 
 ## Syntax
+
 ```csharp
-public sealed class AsepriteFIle
+public sealed class AsepriteFile
 ```
+
 <sub>Inheritance: `Object` → `AsepriteFile`</sub><br/>
 <br/>
 
 ## Properties
-| Property | Description |
-| -------- | ----------- |
-| Size | Gets the width and height, in pixels, of the sprite in this `AsepriteFile`.
-| ColorDepth | Gets the `ColorDepth` (bits per pixel) used by this `AsepriteFile`.
-| Frames | Gets a read-only collection of all `Frame` elements for this `AsepriteFile`.
-| Layers | Gets a read-only collection of all `Layer` elements for this `AsepriteFile`.
-| Tags | Gets a read-only collection of all `Tag` elements for this `AsepriteFile`.
-| Slices | Gets a read-only collection of all `Slice` elements for this `AsepriteFile`.
-| Tilesets | Gets a read-only collection of all `Tileset` elements for this `AsepriteFile`.
-| Warnings | Gets a read-only collection of all warnings that were procduced while importing this `AsepriteFile`.
-| Palette |	Gets the `Palette` for this `AsepriteFile`.
 
+| Property                  | Summary                                                                                                                    |
+| ------------------------- | -------------------------------------------------------------------------------------------------------------------------- |
+| [Size](#size)             | Gets the width and height, in pixels, of the sprite in this [`AsepriteFile`](AsepriteFile-Class).                          |
+| [ColorDepth](#colordepth) | Gets the [`ColorDepth`](ColorDepth-Enum) (bits per pixel) used by this [`AsepriteFile`](AsepriteFile-Class).               |
+| [Frames](#frames)         | Gets a read-only collection of all [`Frame`](Frame-Class) elements for this [`AsepriteFile`](AsepriteFile-Class).          |
+| [Layers](#layers)         | Gets a read-only collection of all [`Layer`](Layer-Class) elements for this [`AsepriteFile`](AsepriteFile-Class).          |
+| [Tags](#tags)             | Gets a read-only collection of all [`Tag`](Tag-Class) elements for this [`AsepriteFile`](AsepriteFile-Class).              |
+| [Slices](#slices)         | Gets a read-only collection of all [`Slice`](Slice-Class) elements for this [`AsepriteFile`](AsepriteFile-Class).          |
+| [Tilesets](#tilesets)     | Gets a read-only collection of all [`Tileset`](Tileset-Class) elements for this [`AsepriteFile`](AsepriteFile-Class).      |
+| [Warnings](#warnings)     | Gets a read-only collection of all warnings that were procduced while importing this [`AsepriteFile`](AsepriteFile-Class). |
+| [Palette](#palette)       | Gets the [`Palette`](Palette-Class) for this [`AsepriteFile`](AsepriteFile-Class).                                         |
+
+### Size
+
+<details><summary>View Details</summary>
+Gets the width and height, in pixels, of the sprite in this [`AsepriteFile`](AsepriteFile-Class).
+
+```csharp
+public Size Size { get; }
+```
+
+</details>
+
+### ColorDepth
+
+<details><summary>View Details</summary>
+Gets the [`ColorDepth`](ColorDepth-Enum) (bits per pixel) used by this [`AsepriteFile`](AsepriteFile-Class)
+
+```csharp
+public ColorDepth ColorDepth { get; }
+```
+
+</details>
+
+### Frames
+
+<details><summary>View Details</summary>
+Gets a read-only collection of all [`Frame`](Frame-Class) elements in this [`AsepriteFile`](AsepriteFile-Class)
+
+```csharp
+public ReadOnlyCollection<Frame> Frames { get; }
+```
+
+</details>
+
+### Layers
+
+<details><summary>View Details</summary>
+Gets a read-only collection of all [`Layer`](Layer-Class) elements in this [`AsepriteFile`](AsepriteFile-Class)
+
+```csharp
+public ReadOnlyCollection<Layer> Layers { get; }
+```
+
+</details>
+
+### Tags
+
+<details><summary>View Details</summary>
+Gets a read-only collection of all [`Tag`](Tag-Class) elements in this [`AsepriteFile`](AsepriteFile-Class)
+
+```csharp
+public ReadOnlyCollection<Tag> Tags { get; }
+```
+
+</details>
+
+### Slices
+
+<details><summary>View Details</summary>
+Gets a read-only collection of all [`Slice`](Slice-Class) elements in this [`AsepriteFile`](AsepriteFile-Class)
+
+```csharp
+public ReadOnlyCollection<Slice> Slices { get; }
+```
+
+</details>
+
+### Tilesets
+
+<details><summary>View Details</summary>
+Gets a read-only collection of all [`Tileset`](Tileset-Class) elements in this [`AsepriteFile`](AsepriteFile-Class)
+
+```csharp
+public ReadOnlyCollection<Tileset> Tilesets { get; }
+```
+
+</details>
+
+### Tilesets
+
+<details><summary>View Details</summary>
+Gets a read-only collection of all warnings that were produced while importing this [`AsepriteFile`](AsepriteFile-Class)
+
+```csharp
+public ReadOnlyCollection<string> Warnings { get; }
+```
+
+</details>
+
+### Palette
+
+<details><summary>View Details</summary>
+Gets the [`Palette`](Palette-Class) for this [`AsepriteFile`](AsepriteFile-Class).
+
+```csharp
+public Palette Palette { get; }
+```
+
+</details>
 
 ## Methods
-| Signature | Description |
-| --- | --- |
-| `FlattenFrame(int, bool)` | Flattens the `Frame` at the specified `index` by blending each `Cel` in the `Frame`, starting with the top most `Cel` and blending down.  The result is a new `Array` of `Color` elements representing the final flattened image of the `Frame` |
-| `FlattenFrame(Frame, bool)` | Flattens the specified `Frame` by blending each `Cel` in the `Frame`, starting with the top most `Cel` and blending down.  The result is an `Array` of `Color` elements representing the final flattened image of the `Frame` |
-| `ToAsepritesheet(SpritesheetOptions)` | Creates a new `Asepritesheet` class instance from the data within this `AsepriteFile` |
+
+| Method                                                                      | Summary                                                                                                                                                                                                                                                                                                               |
+| --------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| [`FlattenFrame(int, bool)`](#flattenframeint-bool)                          | Flattens the [`Frame`](Frame-Class) at the specified `index` by blending each [`Cel`](Cel-Class) in the [`Frame`](Frame-Class), starting with the top most [`Cel`](Cel-Class) and blending down. The result is a new `Array` of `Color` elements representing the final flattened image of the [`Frame`](Frame-Class) |
+| [`FlattenFrame(Frame, bool)`](#flattenframeframe-bool)                      | Flattens the specified [`Frame`](Frame-Class) by blending each [`Cel`](Cel-Class) in the [`Frame`](Frame-Class), starting with the top most [`Cel`](Cel-Class) and blending down. The result is an `Array` of `Color` elements representing the final flattened image fo the [`Frame`](Frame-Class)                   |
+| [`ToAsepritesheet(SpritesheetOptions)`](#toasepritesheetspritesheetoptions) | Creates a new [`Asepritesheet`](Asepritesheet-Class) class instnce from the data within this [`AsepriteFile`](AsepriteFile-Class).                                                                                                                                                                                    |
+
+### FlattenFrame(int, bool)
+
+Flattens the [`Frame`](Frame-Class) at the specified `index` by blending each [`Cel`](Cel-Class) in the [`Frame`](Frame-Class), starting with the top most [`Cel`](Cel-Class) and blending down. The result is a new `Array` of `Color` elements representing the final flattened image of the [`Frame`](Frame-Class)
+
+```csharp
+public Color[] FlattenFrame(int frameIndex, bool onlyVisibleLayers)
+```
+
+**Parameters**
+
+| Name                | Type   | Summary                                                                                                               |
+| ------------------- | ------ | --------------------------------------------------------------------------------------------------------------------- |
+| _frameIndex_        | `int`  | The index of the [`Frame`](Frame-Class) to flatten                                                                    |
+| _onlyVisibleLayers_ | `bool` | Whether only the [`Cel`](Cel-Class) elements that are on a [`Layer`](Layer-Class) that is visible should be included. |
+
+**Returns**
+
+| Type      | Summary                                                                                                              |
+| --------- | -------------------------------------------------------------------------------------------------------------------- |
+| `Color[]` | A new `Array` of `Color` elements that represent the image of the [`Frame`](Frame-Class) once it has been flattened. |
+
+### FlattenFrame(Frame, bool)
+
+Flattens the specified [`Frame`](Frame-Class) by blending each [`Cel`](Cel-Class) in the [`Frame`](Frame-Class), starting with the top most [`Cel`](Cel-Class) and blending down. The result is an `Array` of `Color` elements representing the final flattened image fo the [`Frame`](Frame-Class)
+
+```csharp
+public Color[] FlattenFrame(Frame frame, bool onlyVisibleLayers)
+```
+
+**Parameters**
+
+| Name                | Type   | Summary                                                                                                               |
+| ------------------- | ------ | --------------------------------------------------------------------------------------------------------------------- |
+| _frame_             | `int`  | The [`Frame`](Frame-Class) to flatten.                                                                                |
+| _onlyVisibleLayers_ | `bool` | Whether only the [`Cel`](Cel-Class) elements that are on a [`Layer`](Layer-Class) that is visible should be included. |
+
+**Returns**
+
+| Type      | Summary                                                                                                              |
+| --------- | -------------------------------------------------------------------------------------------------------------------- |
+| `Color[]` | A new `Array` of `Color` elements that represent the image of the [`Frame`](Frame-Class) once it has been flattened. |
 
 ## Examples
+
 The following example demonstrates loading an Aseprite file from disk and writting information read from the file to the console.
 
 ```csharp
@@ -52,7 +198,7 @@ Console.WriteLine($"Frame Count: {aseFile.Frames.Count}");
 for (int i = 0; i < aseFile.Frames.Count; i++)
 {
     Frame frame = aseFile.Frames[i];
-    
+
     Console.WriteLine
     (
         $"""
